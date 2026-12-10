@@ -6,6 +6,7 @@ Caleb Kerstiens
 
 - [Google Colab notebook](ME405_Final_Project_Fuel_Economy.ipynb): Dataset development, neural network training, testing, and interactive Gradio application.
 - [Final project report (PDF)](ME405_FinalProjectCalebKerstiens-1.pdf): Project methodology, results, limitations, and conclusions.
+- [Access instructions (PDF)](ME405_Access_Instructions.pdf): Step-by-step instructions for opening the notebook in Colab, running it, and accessing the Gradio application.
 
 ## Access the application
 
